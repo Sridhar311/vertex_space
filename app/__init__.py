@@ -1,0 +1,1 @@
+# VertexSpace — Python package root
